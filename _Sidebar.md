@@ -1,1 +1,1 @@
-Dit is een sidebar test 
+1. Dit is een sidebar test 1. * 
